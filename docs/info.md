@@ -21,7 +21,8 @@ GF180MCU 3.3 V devices in a 1x2 analog tile. The architecture follows Liu et al.
 - 50 pF of MOS decoupling on VDD, because logic, drivers and comparator share the single 3.3 V supply.
 
 Simulated (transistor level, end to end, 10 MHz clock, -1 dBFS input, 5 process/temperature
-corners): SNDR 48.6 to 50 dB (about 7.8 ENOB). Mismatch and noise are not included in those numbers;
+corners): SNDR 48.6 to 50 dB before layout, and 48.8 to 49.3 dB (about 7.8 ENOB) on the extracted
+full-chip layout (capacitance only). Mismatch and noise are not included in those numbers;
 see the repository's results for the Monte Carlo estimate.
 
 ## How to test
